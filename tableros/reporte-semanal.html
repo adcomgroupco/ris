@@ -6,7 +6,7 @@
 <title>RIS · Reporte semanal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/ris-reportes.css">
+<link rel="stylesheet" href="../assets/css/ris-reportes.css">
 <style>
 /* Filter row: one row above everything it scopes. */
 .filters { position: sticky; top: 0; z-index: 5; background: var(--bg); padding-block: 10px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; border-bottom: 1px solid var(--line); }
@@ -85,13 +85,13 @@ tr.now td { background: var(--accent-soft); }
 <div class="wrap">
 
 <header class="top">
-  <a class="back" href="index.html">← Todos los documentos</a>
+  <a class="back" href="../index.html">← Todos los documentos</a>
   <div class="brand"><i></i>ADCOM <span class="sep">×</span> RIS</div>
   <h1>Reporte semanal · <span>Meta</span></h1>
   <p>Resultados de Meta y de las dos campañas de conversión frente a las metas del flow general. Elige la semana o el rango de fechas y todo el reporte se recalcula.</p>
   <div class="actions">
     <a class="btn" href="https://lookerstudio.google.com/reporting/60560c63-b78a-4e30-a0a8-1d5997f407c4/page/p_zu0jutvzrd" target="_blank" rel="noopener">Abrir dashboard en Looker Studio ↗</a>
-    <a class="btn ghost" href="flow-general.html">Ver el flow general</a>
+    <a class="btn ghost" href="../planes/flow-general.html">Ver el flow general</a>
   </div>
 </header>
 
@@ -156,7 +156,7 @@ tr.now td { background: var(--accent-soft); }
 <footer id="foot"></footer>
 </div>
 
-<script src="data/ris_meta_daily.js"></script>
+<script src="../data/ris_meta_daily.js"></script>
 <script>
 (() => {
   const D = window.RIS_DATA;
