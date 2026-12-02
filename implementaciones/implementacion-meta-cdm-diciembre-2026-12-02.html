@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RIS · Meta CDM diciembre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/css/ris-reportes.css">
+<style>
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+td.l{text-align:left;white-space:normal}
+tr.grp td{background:var(--panel);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left}
+.fase{display:grid;gap:14px}
+.fase+.fase{margin-top:28px}
+.fase-head{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline}
+.fase-head h3{font-size:17px;margin:0}
+.chip{font-size:11px;font-weight:600;border-radius:99px;padding:3px 10px;background:var(--accent-soft)}
+.pz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),260px));gap:16px;align-items:start}
+.pz figure{margin:0;display:grid;gap:8px}
+.pz img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.pz .cap{font-size:13px}
+.pz .cap b{display:block}
+.copy{font-size:14px;line-height:1.55;max-width:80ch;margin:0}
+.copy b{font-weight:600}
+.lista{margin:0;padding-left:20px;display:grid;gap:10px;font-size:14px;max-width:80ch}
+.warn{border-left:4px solid #E3A008;background:#FFF8E1;color:#5B4300;border-radius:8px;padding:14px 16px;font-size:14px;line-height:1.55}
+.ok{color:#0B7A3B;font-weight:600}
+.pend{color:#B45309;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="back" href="../index.html">← Documentos RIS</a>
+<div class="brand"><i></i>ADCOM <span class="sep">×</span> RIS</div>
+<h1>Meta · <span>CDM diciembre 2026</span></h1>
+<p>Implementación de las piezas estáticas del cuadro de materiales de diciembre, concepto «Tu crédito te está esperando». Cada fase del CDM habla con una etapa del proceso de crédito y se montó en el conjunto de Meta que impacta a esas personas. Subido el 2 de diciembre de 2026.</p>
+</header>
+
+<section class="section"><div class="section-head"><div class="eyebrow">Resumen</div><h2>Implementación</h2></div>
+<div class="kpis">
+<div class="kpi"><b>9 piezas</b><span>Estáticas del CDM subidas a Meta</span></div>
+<div class="kpi"><b>7 anuncios</b><span>Activos, en revisión de Meta al subirlos</span></div>
+<div class="kpi"><b>5 conjuntos</b><span>3 de remarketing CRM y 2 de prospección</span></div>
+<div class="kpi"><b>6 reels</b><span>Pendientes: llegaron solo los editables</span></div>
+</div></section>
+
+<section class="section"><div class="section-head"><div class="eyebrow">Configuración</div><h2>Dónde quedó cada pieza</h2></div>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">Fase del CDM</th><th>Piezas</th><th style="text-align:left">Conjunto</th><th>ID del anuncio</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="4">7. Remarketing CRM · solicitud de crédito</td></tr>
+<tr><td class="l">F1 · Tu crédito lleva días esperándote</td><td>D06 + D07</td><td class="l">RMK · Cuenta pendiente</td><td><code>120251124192700336</code></td></tr>
+<tr><td class="l">F2 · Valida tu identidad en pocos pasos</td><td>D10</td><td class="l">RMK · Verificación incompleta</td><td><code>120251124193260336</code></td></tr>
+<tr><td class="l">F3 · Tu cuenta está lista</td><td>D14 + D15</td><td class="l">RMK · Cuenta creada</td><td><code>120251124195770336</code></td></tr>
+<tr><td class="l">F5 · Tu verificación no terminó</td><td>D21 + D22</td><td class="l">RMK · Verificación incompleta</td><td><code>120251124201130336</code></td></tr>
+<tr><td class="l">F6 · Tres pasos para validar tu identidad</td><td>D25</td><td class="l">RMK · Verificación incompleta</td><td><code>120251124203580336</code></td></tr>
+<tr class="grp"><td colspan="4">4. Conversiones · solicitud de crédito</td></tr>
+<tr><td class="l" rowspan="2">F4 · Tu crédito en minutos, desde donde estés</td><td rowspan="2">D18</td><td class="l">Lookalike BD Experian</td><td><code>120251124196700336</code></td></tr>
+<tr><td class="l">Lookalike BD Experian · mujeres</td><td><code>120251124196870336</code></td></tr>
+</tbody></table></div>
+<ul class="lista" style="margin-top:16px">
+<li><b>Post y story en un solo anuncio.</b> Cuando la fase trae las dos versiones (F1, F3 y F5), el anuncio muestra la cuadrada en los feeds y la vertical en stories y reels de Facebook e Instagram.</li>
+<li><b>Textos del CDM.</b> El texto principal es el caption de cada pieza. Titular «Retoma tu solicitud» en remarketing y «Pide tu crédito» en cuenta creada y prospección. Botón «Solicitar ahora».</li>
+<li><b>Destino:</b> <code>https://ris.com.co/?utm_source=meta&amp;utm_medium=thebrand&amp;utm_campaign={{campaign.name}}</code></li>
+<li>Los anuncios que ya estaban en cada conjunto siguen activos. Meta reparte entre todos y con la primera lectura se pausan los que rindan menos.</li>
+</ul>
+</section>
+
+<section class="section"><div class="section-head"><div class="eyebrow">Material</div><h2>Piezas por fase</h2></div>
+
+<div class="fase">
+<div class="fase-head"><h3>F1 · Cuenta pendiente</h3><span class="chip">RMK · Cuenta pendiente</span></div>
+<div class="pz">
+<figure><img src="../assets/img/cdm-diciembre-2026/D06.jpg" alt="D06: hombre en su escritorio con el celular, «Tu crédito lleva días esperándote»" loading="lazy"><span class="cap"><b>D06 · Post 1080×1080</b>Feeds</span></figure>
+<figure><img src="../assets/img/cdm-diciembre-2026/D07.jpg" alt="D07: mujer en la cocina con el celular, «Tu crédito lleva días esperándote»" loading="lazy"><span class="cap"><b>D07 · Story 1080×1920</b>Stories y reels</span></figure>
+</div>
+<p class="copy"><b>Texto:</b> No tienes que empezar desde cero. Tu proceso con RIS quedó guardado y puedes retomarlo ahora mismo desde el celular. En pocos pasos terminas el registro, validas tu identidad y el crédito es tuyo.</p>
+</div>
+
+<div class="fase">
+<div class="fase-head"><h3>F2 · Validación de identidad</h3><span class="chip">RMK · Verificación incompleta</span></div>
+<div class="pz">
+<figure><img src="../assets/img/cdm-diciembre-2026/D10.jpg" alt="D10: mujer con la cédula y el celular, «Valida tu identidad en pocos pasos»" loading="lazy"><span class="cap"><b>D10 · Post 1080×1080</b>Todas las ubicaciones</span></figure>
+</div>
+<p class="copy"><b>Texto:</b> Este es el paso donde más personas se quedan. No porque sea difícil, sino porque no saben qué tener listo. Con RIS es sencillo: cédula física original, buena luz y rostro de frente. Eso es todo. Tu crédito está a un paso de ser tuyo.</p>
+</div>
+
+<div class="fase">
+<div class="fase-head"><h3>F3 · Cuenta creada</h3><span class="chip">RMK · Cuenta creada</span></div>
+<div class="pz">
+<figure><img src="../assets/img/cdm-diciembre-2026/D14.jpg" alt="D14: hombre en un pasillo con el celular, «Tu cuenta está lista. Ahora pide tu crédito»" loading="lazy"><span class="cap"><b>D14 · Post 1080×1080</b>Feeds</span></figure>
+<figure><img src="../assets/img/cdm-diciembre-2026/D15.jpg" alt="D15: mujer detrás del mostrador, «Si ya tienes cuenta en Ris solo falta pedir tu crédito»" loading="lazy"><span class="cap"><b>D15 · Story 1080×1920</b>Stories y reels</span></figure>
+</div>
+<p class="copy"><b>Texto:</b> Ya tienes lo más difícil: tu cuenta con RIS creada. Ahora solo falta un paso: solicitar tu crédito directo desde el celular, sin filas, sin papeles, sin salir de casa. El dinero que necesitas está a unos toques de distancia.</p>
+</div>
+
+<div class="fase">
+<div class="fase-head"><h3>F4 · Crédito 100% digital</h3><span class="chip">4. Solicitud · prospección</span></div>
+<div class="pz">
+<figure><img src="../assets/img/cdm-diciembre-2026/D18.jpg" alt="D18: mujer en su bodega con el celular y la mascota de RIS, «Tu crédito en minutos, desde donde estés»" loading="lazy"><span class="cap"><b>D18 · Post 1080×1080</b>Todas las ubicaciones</span></figure>
+</div>
+<p class="copy"><b>Texto:</b> Con RIS no hay filas, no hay papeleo, no hay que desplazarse. Todo el proceso es digital: lo haces desde el celular, a la hora que quieras, sin interrumpir tu día. Rápido, confiable y pensado para gente que no tiene tiempo que perder.</p>
+</div>
+
+<div class="fase">
+<div class="fase-head"><h3>F5 · Verificación incompleta</h3><span class="chip">RMK · Verificación incompleta</span></div>
+<div class="pz">
+<figure><img src="../assets/img/cdm-diciembre-2026/D21.jpg" alt="D21: mujer en su taller de costura, «Tu verificación no terminó. Continúa y recibe tu crédito»" loading="lazy"><span class="cap"><b>D21 · Post 1080×1080</b>Feeds</span></figure>
+<figure><img src="../assets/img/cdm-diciembre-2026/D22.jpg" alt="D22: hombre en la plaza de mercado, «Tu verificación no terminó. Continúa y recibe tu crédito»" loading="lazy"><span class="cap"><b>D22 · Story 1080×1920</b>Stories y reels</span></figure>
+</div>
+<p class="copy"><b>Texto:</b> A veces el proceso se interrumpe: la cámara no detectó el rostro, el tiempo expiró, algo pasó. No es un rechazo. Es solo un paso pendiente. Con RIS puedes retomar tu verificación de identidad en pocos minutos y continuar con tu solicitud exactamente donde la dejaste.</p>
+</div>
+
+<div class="fase">
+<div class="fase-head"><h3>F6 · Tres pasos para validar</h3><span class="chip">RMK · Verificación incompleta</span></div>
+<div class="pz">
+<figure><img src="../assets/img/cdm-diciembre-2026/D25.jpg" alt="D25: mujer en su tienda con la cédula, «Tres pasos para validar tu identidad sin contratiempos»" loading="lazy"><span class="cap"><b>D25 · Post 1080×1080</b>Todas las ubicaciones</span></figure>
+</div>
+<p class="copy"><b>Texto:</b> La validación de identidad es el paso donde más solicitudes se quedan a medias, casi siempre por detalles fáciles de resolver. Ten tu cédula física original a la mano, ponte en un lugar con buena luz y tómate una foto de frente sin gafas ni gorra. Con eso, tu solicitud sigue su curso.</p>
+</div>
+</section>
+
+<section class="section"><div class="section-head"><div class="eyebrow">Control</div><h2>CDM frente a lo recibido</h2></div>
+<div class="table-wrap"><table>
+<thead><tr><th style="text-align:left">Fase</th><th>Post</th><th>Story</th><th>Reel</th></tr></thead>
+<tbody>
+<tr><td class="l">F1 · Cuenta pendiente</td><td class="ok">D06 ✓</td><td class="ok">D07 ✓</td><td class="pend">D08 · falta video</td></tr>
+<tr><td class="l">F2 · Validación de identidad</td><td class="ok">D10 ✓</td><td>No aplica</td><td class="pend">D12 · falta video</td></tr>
+<tr><td class="l">F3 · Cuenta creada</td><td class="ok">D14 ✓</td><td class="ok">D15 ✓</td><td class="pend">D16 · falta video</td></tr>
+<tr><td class="l">F4 · Crédito 100% digital</td><td class="ok">D18 ✓</td><td>No aplica</td><td class="pend">D19 · falta video</td></tr>
+<tr><td class="l">F5 · Verificación incompleta</td><td class="ok">D21 ✓</td><td class="ok">D22 ✓</td><td class="pend">D23 · falta video</td></tr>
+<tr><td class="l">F6 · Validación de identidad</td><td class="ok">D25 ✓</td><td>No aplica</td><td class="pend">D26 · falta video</td></tr>
+</tbody></table></div>
+<p class="note">El número de cada pieza es su página en el CDM. Titulares, pasos de validación y escenas coinciden con lo aprobado.</p>
+<div class="warn" style="margin-top:12px"><b>Pendiente con TheBrand.</b>
+<ul class="lista" style="margin-top:8px">
+<li><b>Los 6 reels en MP4.</b> En Box llegaron solo los Photoshop (D08, D12, D16, D19, D23 y D26). Se suben a los mismos conjuntos en cuanto lleguen.</li>
+<li><b>Botón dentro de la imagen.</b> Las piezas dicen «Lo quiero» y el CDM pide «Retomar mi solicitud». En Meta el botón del anuncio dice «Solicitar ahora» y el titular «Retoma tu solicitud».</li>
+<li><b>D15:</b> falta la coma en «Si ya tienes cuenta en Ris, solo falta pedir tu crédito».</li>
+</ul></div>
+</section>
+
+<section class="section"><div class="section-head"><div class="eyebrow">Seguimiento</div><h2>Próximos pasos</h2></div>
+<ul class="lista">
+<li><b>3/12:</b> confirmar que Meta aprobó los 7 anuncios y que están entregando.</li>
+<li><b>9/12:</b> primera lectura por conjunto: costo por solicitud, CTR y frecuencia de las piezas nuevas frente a los reels anteriores. Se pausan los anuncios que rindan menos.</li>
+<li>Subir los reels de cada fase cuando TheBrand los entregue en video.</li>
+<li>Coordinar los mensajes con los SMS de contactabilidad para cada etapa (cuenta pendiente, cuenta creada y verificación incompleta).</li>
+</ul>
+</section>
+
+<footer>ADCOM · Implementación del 2 de diciembre de 2026 en la cuenta ADCOM 2024 - RIS (act_446594098491052). CDM: «CDM_DICIEMBRE ENERO», aprobado por correo el 02/12.</footer>
+</div>
+</body>
+</html>
