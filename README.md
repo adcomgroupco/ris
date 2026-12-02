@@ -6,6 +6,7 @@ Sitio de consulta de reportes, propuestas y plan de acción de Meta Ads para RIS
 
 - `index.html`: página principal.
 - `tableros/reporte-semanal.html`: reporte semanal de Meta con filtro de fechas, frente a las metas del flow.
+- `informes/resultados-google-nov-2026.html`: resultados de Google Search y Demand Gen Gmail en noviembre de 2026: cifras, búsquedas de marca y genéricas, versiones de Gmail, visitas y solicitudes antes y después de activar Google, medición pendiente y próximos pasos.
 - `informes/mejores-piezas-meta-nov-2026.html`: mejores piezas de Meta del 1 al 25 de noviembre de 2026: print, pilar, mensaje, impresiones, alcance, clics, CTR y VTR (imágenes en `assets/img/mejores-piezas-nov-2026/`).
 - `implementaciones/implementacion-google-search-2026-11-06.html`: implementación de la campaña de Google Search de solicitud de crédito: ficha técnica, landing, anuncios, palabras clave, negativas y extensiones (logo, nombre, fragmento e imágenes, actualizado 18/11).
 - `implementaciones/implementacion-google-demandgen-gmail-2026-11-13.html`: implementación de Demand Gen solo Gmail (solicitud de crédito): ficha técnica, vista en Gmail, piezas, textos, audiencia y reparto del presupuesto de Google.
