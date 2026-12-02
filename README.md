@@ -15,7 +15,7 @@ Sitio de consulta de reportes, propuestas y plan de acción de Meta Ads para RIS
 - `tableros/funnel-desembolsos.html`: funnel de desembolsos octubre vs septiembre (días 1–13) y plan conjunto con RIS.
 - `planes/propuesta-medios-adicionales.html`: propuesta de medios adicionales (Google Search y TikTok): objetivo de CPA, flow de prueba y estado actual. La presentación original está en `planes/propuesta-medios-presentacion.html`.
 - `informes/caso-exito-costo-desembolso-2026.html`: caso de éxito 2026, costo por desembolso con corte a noviembre y nuevos medios.
-- `cierres/`: PDFs de cierre mensual del dashboard de Meta (julio, agosto y octubre de 2026).
+- `cierres/`: PDFs de cierre mensual del dashboard de Looker: Meta en julio, agosto y octubre de 2026; Meta y Google en noviembre de 2026.
 - `planes/flow-general.html`: propuesta del flow general de medios, octubre 2026 a junio 2027.
 - `planes/ris-meta-credit-action-plan.html`: informe y plan de acción.
 - `data/ris_meta_daily.js`: datos diarios de Meta que lee el reporte semanal.
