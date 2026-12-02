@@ -10,6 +10,7 @@ Sitio de consulta de reportes, propuestas y plan de acción de Meta Ads para RIS
 - `informes/mejores-piezas-meta-nov-2026.html`: mejores piezas de Meta del 1 al 25 de noviembre de 2026: print, pilar, mensaje, impresiones, alcance, clics, CTR y VTR (imágenes en `assets/img/mejores-piezas-nov-2026/`).
 - `implementaciones/implementacion-google-search-2026-11-06.html`: implementación de la campaña de Google Search de solicitud de crédito: ficha técnica, landing, anuncios, palabras clave, negativas y extensiones (logo, nombre, fragmento e imágenes, actualizado 18/11).
 - `implementaciones/implementacion-google-demandgen-gmail-2026-11-13.html`: implementación de Demand Gen solo Gmail (solicitud de crédito): ficha técnica, vista en Gmail, piezas, textos, audiencia y reparto del presupuesto de Google.
+- `planes/flow-diciembre-2026.html`: propuesta del flow de diciembre 2026: 350 desembolsos a $35.000 ($12,25M), reparto por campaña de Meta y Google, criterios, referencia histórica y compromisos de ADCOM y RIS.
 - `planes/ruta-750-desembolsos.html`: ruta a 750 desembolsos de noviembre 2026: cierre de octubre, cuello de botella en identidad, escenarios, Google y remarketing, compromisos ADCOM y RIS.
 - `planes/plan-de-choque.html`: plan de choque de octubre 2026: rendimientos decrecientes, prioridades con RIS y acciones en Meta.
 - `tableros/funnel-desembolsos.html`: funnel de desembolsos octubre vs septiembre (días 1–13) y plan conjunto con RIS.
